@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Color Changer</h1>
+        <div class="color-display" id="colorDisplay">
+            Background Color: <span id="currentColor">#FFFFFF</span>
+        </div>
+        <div class="controls">
+            <button id="randomColor">Random Color</button>
+            <button id="resetColor">Reset</button>
+            <div class="color-picker">
+                <label for="customColor">Or pick a color:</label>
+                <input type="color" id="customColor" value="#ffffff">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
